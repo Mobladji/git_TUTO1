@@ -1,7 +1,13 @@
-#Dcoumentation du repo
+Dcoumentation du repo
 
-'''
-bash
+'''bash
 git init
 git remote add origin SSH_REPO
+'''
+
+## creation de nouvelle branche
+'''bash
+git checkout -b develop
+git status 
+git add README.md
 '''
