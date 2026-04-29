@@ -10,4 +10,5 @@ git remote add origin SSH_REPO
 git checkout -b develop
 git status 
 git add README.md
+git commit -m "ajout d'une nouvelle branche"
 '''
